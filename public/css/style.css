@@ -96,7 +96,7 @@ a { color: inherit; text-underline-offset: 0.2em; }
 .logo { display: inline-flex; align-items: center; gap: 10px; font-family: var(--font-display); font-weight: 600; font-size: 22px;
   color: var(--navy); text-decoration: none; }
 .logo__mark { width: 36px; height: 36px; border-radius: 12px; background: var(--blue); color: var(--white); display: grid; place-items: center; }
-.logo__mark svg { width: 20px; height: 20px; }
+.logo__mark svg { width: 26px; height: 26px; }
 .nav { display: flex; gap: 28px; margin-inline-start: auto; }
 .nav a { font-weight: 500; text-decoration: none; color: var(--navy); padding: 8px 0; background: linear-gradient(currentColor, currentColor) 100% 100% / 0 1.5px no-repeat;
   transition: background-size 200ms var(--ease-out); }
@@ -177,7 +177,7 @@ a { color: inherit; text-underline-offset: 0.2em; }
 .footer__grid { display: grid; grid-template-columns: 1.2fr 1fr 1.3fr; gap: 20px 32px; align-items: start; }
 .footer .logo { font-size: 18px; gap: 8px; }
 .footer .logo__mark { width: 30px; height: 30px; border-radius: 10px; }
-.footer .logo__mark svg { width: 16px; height: 16px; }
+.footer .logo__mark svg { width: 22px; height: 22px; }
 .footer__about p { margin-top: 6px; color: var(--muted); }
 .footer h3 { font-size: 13px; font-weight: 600; color: var(--muted); margin-bottom: 4px; }
 .footer__col p { color: var(--navy); }
