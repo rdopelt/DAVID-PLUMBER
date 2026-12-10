@@ -37,7 +37,7 @@
       </div>
       <div class="a11y__foot">
         <button type="button" class="a11y__reset" data-a11y-reset>איפוס הגדרות</button>
-        <a href="accessibility.html">הצהרת נגישות</a>
+        <a href="/accessibility">הצהרת נגישות</a>
       </div>
     </div>`;
   // on the home page the menu sits just before the call button; elsewhere at the end of the bar
