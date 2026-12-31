@@ -577,12 +577,19 @@ html[data-a11y-still] .stream { display: none !important; }
 .ticks { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; font-size: 18px; }
 .ticks li { position: relative; padding-inline-start: 30px; }
 .ticks li::before { content: "✓"; position: absolute; inset-inline-start: 0; color: var(--green); font-weight: 700; }
-.steps { list-style: none; counter-reset: step; margin: 0; padding: 0; display: grid; gap: 14px; }
-.steps li { position: relative; counter-increment: step; background: var(--sky-50); border: 1px solid var(--sky-200);
-  border-radius: var(--r-md); padding: 18px 20px; padding-inline-start: 68px; font-size: 17.5px; line-height: 1.7; }
-.steps li::before { content: counter(step); position: absolute; inset-inline-start: 18px; top: 16px; width: 34px; height: 34px;
-  border-radius: 50%; background: var(--blue); color: var(--white); display: grid; place-items: center;
-  font-family: var(--font-display); font-weight: 600; font-size: 17px; }
+/* flowing timeline */
+.steps { list-style: none; counter-reset: step; margin: 8px 0 0; padding: 0; position: relative; }
+.steps::before { content: ""; position: absolute; inset-inline-start: 25px; top: 14px; bottom: 14px; width: 3px; border-radius: 3px;
+  background: linear-gradient(180deg, var(--sky-300, #7cc4e8), var(--blue) 55%, var(--green, #2e9e62)); opacity: .55; }
+.steps li { position: relative; counter-increment: step; padding: 14px 0 14px; padding-inline-start: 76px;
+  font-size: 17.5px; line-height: 1.75; }
+.steps li + li { border-top: 1px dashed var(--line); }
+.steps li::before { content: counter(step); position: absolute; inset-inline-start: 4px; top: 12px; width: 44px; height: 44px;
+  border-radius: 50% 50% 50% 6px; transform: rotate(-45deg); background: linear-gradient(140deg, var(--blue), var(--blue-deep));
+  color: transparent; box-shadow: 0 6px 16px rgba(10,90,160,.28); }
+.steps li::after { content: counter(step); position: absolute; inset-inline-start: 4px; top: 12px; width: 44px; height: 44px;
+  display: grid; place-items: center; color: var(--white); font-family: var(--font-display); font-weight: 700; font-size: 18px; }
+.steps li strong { color: var(--blue-deep); }
 .cases { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
 .case { background: var(--white); border: 1px solid var(--line); border-radius: var(--r-md); padding: 24px; box-shadow: var(--shadow-sm); }
 .case h3 { margin: 0 0 8px; font-size: 20px; }
@@ -610,7 +617,7 @@ html[data-a11y-still] .stream { display: none !important; }
   .page-hero { padding: 32px 0 48px; }
   .content { padding: 44px var(--gut) 64px; }
   .cases { grid-template-columns: 1fr; }
-  .steps li { padding-inline-start: 60px; font-size: 16.5px; }
+  .steps li { padding-inline-start: 68px; font-size: 16.5px; }
   .price-table { font-size: 16px; }
   .price-table th, .price-table td { padding: 12px 14px; }
 }
